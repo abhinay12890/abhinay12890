@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0c&height=180&section=header&text=KALAVAKURI%20ABHINAY&fontSize=55&fontAlignY=40&animation=fadeIn&fontColor=00D4FF&desc=MACHINE%20LEARNING%20ENGINEER%20%7C%20IIT%20BHILAI%20'24&descAlignY=70&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0c&height=180&section=header&text=KALAVAKURI%20ABHINAY&fontSize=55&fontAlignY=40&animation=fadeIn&fontColor=00D4FF&desc=DATA%20SCIENTIST%20%7C%20IIT%20BHILAI%20'24&descAlignY=70&descSize=18" width="100%" />
 
 <br/>
 
