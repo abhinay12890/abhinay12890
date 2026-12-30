@@ -27,7 +27,7 @@
 
 A faulty wafer can ship. A lesion can be missed. A handful of customers can carry most of the revenue. Accuracy hides all three.
 
-I build models and analyses that go looking for the rare case, then report the number that fits the cost of being wrong: PR-AUC instead of accuracy alone, recall next to precision, thresholds chosen on validation data only, and limits stated in the same breath as results.
+I build models and analyses that go looking for the rare case, then report the number that fits the cost of being wrong: PR-AUC instead of accuracy alone, recall next to precision, thresholds selected using training-only out-of-fold or validation predictions, never the held-out test set, and limits stated in the same breath as results.
 
 B.Tech from IIT Bhilai (2020–2024). Data Science Intern at Zaalima (Nov 2025 – Jan 2026) and Data Analyst Intern at Labmentix (Feb – May 2025). Based in Hyderabad; open to entry-level Data Scientist, ML Engineer and Applied AI Engineer roles in India.
 
